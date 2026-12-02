@@ -1,0 +1,32 @@
+code15_s0 pntd SB npos 114 true sens 0.667 spec 0.997 ppv 0.760 prev 0.012
+code15_s0 pntd ST npos 777 true sens 0.489 spec 0.994 ppv 0.886 prev 0.083
+code15_s1 pntd SB npos 114 true sens 0.596 spec 0.998 ppv 0.800 prev 0.012
+code15_s1 pntd ST npos 777 true sens 0.718 spec 0.989 ppv 0.853 prev 0.083
+code15_s2 pntd SB npos 114 true sens 0.693 spec 0.998 ppv 0.782 prev 0.012
+code15_s2 pntd ST npos 777 true sens 0.598 spec 0.990 ppv 0.849 prev 0.083
+isp_s0 pntd SB npos 114 true sens 0.860 spec 0.928 ppv 0.128 prev 0.012
+isp_s0 pntd ST npos 777 true sens 0.716 spec 0.984 ppv 0.801 prev 0.083
+isp_s1 pntd SB npos 114 true sens 0.947 spec 0.917 ppv 0.123 prev 0.012
+isp_s1 pntd ST npos 777 true sens 0.745 spec 0.986 ppv 0.832 prev 0.083
+isp_s2 pntd SB npos 114 true sens 0.825 spec 0.929 ppv 0.126 prev 0.012
+isp_s2 pntd ST npos 777 true sens 0.556 spec 0.991 ppv 0.852 prev 0.083
+metric                auroc     npv     ppv    prev    sens    spec
+method                                                             
+BBSE                 0.0187  0.0135  0.2999  0.0220  0.1471  0.0133
+CBPE                 0.0102  0.0122  0.2447  0.0255  0.1192  0.0146
+CM-ATC                  NaN  0.0105  0.2951  0.0252  0.0917  0.0176
+CM-DoC                  NaN  0.0117  0.2657  0.0250  0.1296  0.0163
+Instr-prev           0.0187  0.0098  0.3218  0.0206  0.1471  0.0133
+Joint-prev           0.0187  0.0102  0.2161  0.0143  0.1471  0.0133
+LPM                  0.0145  0.0146  0.1032  0.0186  0.0826  0.0056
+LPM(cell)            0.0148  0.0125  0.1078  0.0165  0.0918  0.0055
+LPM(src-def)         0.0231  0.0191  0.3052  0.0386  0.0925  0.0229
+LS-EM                0.0187  0.0125  0.3051  0.0207  0.1471  0.0133
+Mix-z                0.0457  0.1182  0.3503  0.1362  0.4021  0.0248
+PA-EM(ci)            0.0235  0.0340  0.3408  0.0554  0.1809  0.0242
+PA-EM(copula)        0.0245  0.0371  0.3182  0.0573  0.1877  0.0231
+PA-EM-joint(ci)      0.0235  0.0304  0.3244  0.0516  0.1677  0.0236
+PA-EM-joint(copula)  0.0270  0.0345  0.2977  0.0541  0.1801  0.0221
+Rule-ref             0.0599  0.0290  0.2703  0.0473  0.1724  0.0193
+Rule-ref(calib)      0.0203  0.0272  0.1262  0.0309  0.1494  0.0057
+Source               0.0187  0.0153  0.2416  0.0412  0.1471  0.0133

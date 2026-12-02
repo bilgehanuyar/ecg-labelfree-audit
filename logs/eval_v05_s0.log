@@ -1,0 +1,35 @@
+code15_s0 cpsc AF npos 1221 true sens 0.819 spec 0.946 ppv 0.767 prev 0.178
+code15_s0 cpsc 1dAVb npos 722 true sens 0.139 spec 0.996 ppv 0.806 prev 0.105
+code15_s0 cpsc RBBB npos 1857 true sens 0.576 spec 0.993 ppv 0.970 prev 0.270
+code15_s0 cpsc LBBB npos 236 true sens 0.682 spec 0.998 ppv 0.925 prev 0.034
+code15_s0 isp AF npos 206 true sens 0.888 spec 0.989 ppv 0.871 prev 0.075
+code15_s0 isp 1dAVb npos 119 true sens 0.269 spec 0.996 ppv 0.762 prev 0.044
+code15_s0 isp RBBB npos 86 true sens 0.849 spec 0.997 ppv 0.890 prev 0.031
+code15_s0 isp LBBB npos 54 true sens 0.981 spec 0.998 ppv 0.898 prev 0.020
+code15_s0 isp SB npos 209 true sens 0.124 spec 0.998 ppv 0.867 prev 0.077
+code15_s0 isp ST npos 101 true sens 0.762 spec 0.995 ppv 0.846 prev 0.037
+code15_s0 codetest 1dAVb npos 28 true sens 0.179 spec 0.999 ppv 0.833 prev 0.034
+code15_s0 codetest RBBB npos 34 true sens 0.882 spec 0.992 ppv 0.833 prev 0.041
+code15_s0 codetest LBBB npos 30 true sens 0.833 spec 0.999 ppv 0.962 prev 0.036
+code15_s0 codetest SB npos 16 true sens 0.875 spec 0.996 ppv 0.824 prev 0.019
+code15_s0 codetest ST npos 37 true sens 0.865 spec 0.999 ppv 0.970 prev 0.045
+metric                auroc     npv     ppv    prev    sens    spec
+method                                                             
+BBSE                 0.0295  0.0262  0.2636  0.0309  0.1833  0.0080
+CBPE                 0.0255  0.0236  0.2347  0.0296  0.1441  0.0084
+CM-ATC                  NaN  0.0240  0.2383  0.0293  0.1597  0.0075
+CM-DoC                  NaN  0.0237  0.2333  0.0293  0.1432  0.0080
+Instr-prev           0.0295  0.0207  0.2579  0.0305  0.1833  0.0080
+Joint-prev           0.0295  0.0234  0.2224  0.0271  0.1833  0.0080
+LPM                  0.0271  0.0390  0.1147  0.0391  0.1226  0.0030
+LPM(emp-err)*        0.0269  0.0452  0.1223  0.0445  0.1121  0.0033
+LPM(src-def)         0.0354  0.0402  0.1061  0.0401  0.1760  0.0029
+LS-EM                0.0295  0.0294  0.2576  0.0392  0.1833  0.0080
+Mix-z                0.0333  0.1253  0.1196  0.1225  0.2583  0.0049
+PA-EM(ci)            0.0246  0.0437  0.1147  0.0454  0.2016  0.0056
+PA-EM(copula)        0.0421  0.0345  0.0778  0.0348  0.1958  0.0037
+PA-EM-joint(ci)      0.0263  0.0364  0.1127  0.0382  0.1979  0.0054
+PA-EM-joint(copula)  0.0675  0.0270  0.1340  0.0282  0.1967  0.0045
+Rule-ref             0.0621  0.0529  0.1175  0.0541  0.1718  0.0063
+Rule-ref(calib)      0.0563  0.0433  0.1395  0.0452  0.1629  0.0060
+Source               0.0295  0.0263  0.2425  0.0496  0.1833  0.0080

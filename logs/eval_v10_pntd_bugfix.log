@@ -1,0 +1,68 @@
+code15_s0 pntd AF npos 479 true sens 0.714 spec 0.969 ppv 0.550 prev 0.051
+code15_s0 pntd 1dAVb npos 369 true sens 0.133 spec 0.998 ppv 0.710 prev 0.039
+code15_s0 pntd RBBB npos 493 true sens 0.736 spec 0.995 ppv 0.901 prev 0.053
+code15_s0 pntd LBBB npos 411 true sens 0.506 spec 0.997 ppv 0.900 prev 0.044
+code15_s0 pntd SB npos 114 true sens 0.667 spec 0.997 ppv 0.760 prev 0.012
+code15_s0 pntd ST npos 777 true sens 0.489 spec 0.994 ppv 0.886 prev 0.083
+code15_s1 pntd AF npos 479 true sens 0.850 spec 0.954 ppv 0.501 prev 0.051
+code15_s1 pntd 1dAVb npos 369 true sens 0.320 spec 0.991 ppv 0.584 prev 0.039
+code15_s1 pntd RBBB npos 493 true sens 0.684 spec 0.995 ppv 0.892 prev 0.053
+code15_s1 pntd LBBB npos 411 true sens 0.530 spec 0.997 ppv 0.893 prev 0.044
+code15_s1 pntd SB npos 114 true sens 0.596 spec 0.998 ppv 0.800 prev 0.012
+code15_s1 pntd ST npos 777 true sens 0.718 spec 0.989 ppv 0.853 prev 0.083
+code15_s2 pntd AF npos 479 true sens 0.820 spec 0.959 ppv 0.521 prev 0.051
+code15_s2 pntd 1dAVb npos 369 true sens 0.220 spec 0.997 ppv 0.771 prev 0.039
+code15_s2 pntd RBBB npos 493 true sens 0.546 spec 0.998 ppv 0.931 prev 0.053
+code15_s2 pntd LBBB npos 411 true sens 0.258 spec 0.999 ppv 0.922 prev 0.044
+code15_s2 pntd SB npos 114 true sens 0.693 spec 0.998 ppv 0.782 prev 0.012
+code15_s2 pntd ST npos 777 true sens 0.598 spec 0.990 ppv 0.849 prev 0.083
+cpsc_s0 pntd AF npos 479 true sens 0.733 spec 0.946 ppv 0.421 prev 0.051
+cpsc_s0 pntd 1dAVb npos 369 true sens 0.518 spec 0.972 ppv 0.433 prev 0.039
+cpsc_s0 pntd RBBB npos 493 true sens 0.763 spec 0.876 ppv 0.255 prev 0.053
+cpsc_s0 pntd LBBB npos 411 true sens 0.659 spec 0.964 ppv 0.453 prev 0.044
+cpsc_s1 pntd AF npos 479 true sens 0.760 spec 0.917 ppv 0.331 prev 0.051
+cpsc_s1 pntd 1dAVb npos 369 true sens 0.602 spec 0.952 ppv 0.340 prev 0.039
+cpsc_s1 pntd RBBB npos 493 true sens 0.836 spec 0.807 ppv 0.194 prev 0.053
+cpsc_s1 pntd LBBB npos 411 true sens 0.543 spec 0.965 ppv 0.415 prev 0.044
+cpsc_s2 pntd AF npos 479 true sens 0.662 spec 0.964 ppv 0.496 prev 0.051
+cpsc_s2 pntd 1dAVb npos 369 true sens 0.580 spec 0.964 ppv 0.395 prev 0.039
+cpsc_s2 pntd RBBB npos 493 true sens 0.884 spec 0.808 ppv 0.204 prev 0.053
+cpsc_s2 pntd LBBB npos 411 true sens 0.426 spec 0.992 ppv 0.697 prev 0.044
+isp_s0 pntd AF npos 479 true sens 0.779 spec 0.949 ppv 0.452 prev 0.051
+isp_s0 pntd 1dAVb npos 369 true sens 0.637 spec 0.938 ppv 0.298 prev 0.039
+isp_s0 pntd RBBB npos 493 true sens 0.781 spec 0.970 ppv 0.594 prev 0.053
+isp_s0 pntd LBBB npos 411 true sens 0.428 spec 0.996 ppv 0.815 prev 0.044
+isp_s0 pntd SB npos 114 true sens 0.860 spec 0.928 ppv 0.128 prev 0.012
+isp_s0 pntd ST npos 777 true sens 0.716 spec 0.984 ppv 0.801 prev 0.083
+isp_s1 pntd AF npos 479 true sens 0.820 spec 0.921 ppv 0.360 prev 0.051
+isp_s1 pntd 1dAVb npos 369 true sens 0.696 spec 0.915 ppv 0.251 prev 0.039
+isp_s1 pntd RBBB npos 493 true sens 0.771 spec 0.985 ppv 0.741 prev 0.053
+isp_s1 pntd LBBB npos 411 true sens 0.314 spec 0.999 ppv 0.908 prev 0.044
+isp_s1 pntd SB npos 114 true sens 0.947 spec 0.917 ppv 0.123 prev 0.012
+isp_s1 pntd ST npos 777 true sens 0.745 spec 0.986 ppv 0.832 prev 0.083
+isp_s2 pntd AF npos 479 true sens 0.818 spec 0.944 ppv 0.439 prev 0.051
+isp_s2 pntd 1dAVb npos 369 true sens 0.339 spec 0.984 ppv 0.458 prev 0.039
+isp_s2 pntd RBBB npos 493 true sens 0.702 spec 0.992 ppv 0.836 prev 0.053
+isp_s2 pntd LBBB npos 411 true sens 0.616 spec 0.992 ppv 0.783 prev 0.044
+isp_s2 pntd SB npos 114 true sens 0.825 spec 0.929 ppv 0.126 prev 0.012
+isp_s2 pntd ST npos 777 true sens 0.556 spec 0.991 ppv 0.852 prev 0.083
+metric                auroc     npv     ppv    prev    sens    spec
+method                                                             
+BBSE                 0.0415  0.0135  0.3393  0.0317  0.2176  0.0247
+CBPE                 0.0247  0.0143  0.2653  0.0317  0.1101  0.0197
+CM-ATC                  NaN  0.0152  0.2884  0.0312  0.1072  0.0186
+CM-DoC                  NaN  0.0136  0.2783  0.0315  0.1186  0.0208
+Instr-prev           0.0415  0.0106  0.2847  0.0221  0.2176  0.0247
+Joint-prev           0.0415  0.0126  0.2409  0.0202  0.2176  0.0247
+LPM                  0.0737  0.0358  0.1433  0.0381  0.1532  0.0070
+LPM(emp-err)*        0.0687  0.0340  0.1587  0.0381  0.1485  0.0072
+LPM(src-def)         0.0764  0.0373  0.2070  0.0449  0.1535  0.0124
+LS-EM                0.0415  0.0141  0.3151  0.0341  0.2176  0.0247
+Mix-z                0.0491  0.1636  0.3974  0.1864  0.3363  0.0342
+PA-EM(ci)            0.0317  0.0276  0.2204  0.0422  0.1459  0.0167
+PA-EM(copula)        0.0469  0.0217  0.1660  0.0289  0.1517  0.0095
+PA-EM-joint(ci)      0.0298  0.0260  0.2175  0.0410  0.1456  0.0171
+PA-EM-joint(copula)  0.0903  0.0206  0.1891  0.0286  0.1714  0.0108
+Rule-ref             0.1266  0.0568  0.1821  0.0622  0.2439  0.0089
+Rule-ref(calib)      0.1289  0.0526  0.1398  0.0502  0.2379  0.0048
+Source               0.0415  0.0133  0.2932  0.0467  0.2176  0.0247

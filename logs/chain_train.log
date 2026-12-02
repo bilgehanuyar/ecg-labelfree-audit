@@ -1,0 +1,1 @@
+bash: line 1:  1660 Killed                  python3 src/train.py --source code15 --seed $s --epochs 15 --patience 4 --max_train 30000 --targets cpsc,isp,codetest > logs/train_code15_s$s.log 2>&1

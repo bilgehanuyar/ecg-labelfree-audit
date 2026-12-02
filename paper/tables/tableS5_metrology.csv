@@ -1,0 +1,5 @@
+Measurement,Half,n,Bias (ms),Robust SD (ms),MAE (ms),Pearson r
+PR interval,development (odd IDs),685,5.0,11.1,13.4,0.694
+QRS duration,development (odd IDs),766,-10.0,18.5,17.1,0.525
+PR interval,test (even IDs),655,6.2,11.1,14.6,0.558
+QRS duration,test (even IDs),761,-10.9,19.3,17.0,0.507

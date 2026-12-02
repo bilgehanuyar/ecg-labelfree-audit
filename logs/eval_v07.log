@@ -1,0 +1,53 @@
+cpsc_s0 isp AF npos 206 true sens 0.563 spec 0.983 ppv 0.725 prev 0.075
+cpsc_s0 isp 1dAVb npos 119 true sens 0.454 spec 0.966 ppv 0.375 prev 0.044
+cpsc_s0 isp RBBB npos 86 true sens 0.767 spec 0.929 ppv 0.261 prev 0.031
+cpsc_s0 isp LBBB npos 54 true sens 0.963 spec 0.983 ppv 0.536 prev 0.020
+cpsc_s0 codetest 1dAVb npos 28 true sens 0.571 spec 0.980 ppv 0.500 prev 0.034
+cpsc_s0 codetest RBBB npos 34 true sens 0.529 spec 0.855 ppv 0.135 prev 0.041
+cpsc_s0 codetest LBBB npos 30 true sens 0.767 spec 0.881 ppv 0.195 prev 0.036
+cpsc_s0 code15 AF npos 290 true sens 0.469 spec 0.871 ppv 0.067 prev 0.019
+cpsc_s0 code15 1dAVb npos 257 true sens 0.105 spec 0.989 ppv 0.138 prev 0.017
+cpsc_s0 code15 RBBB npos 413 true sens 0.569 spec 0.930 ppv 0.188 prev 0.028
+cpsc_s0 code15 LBBB npos 245 true sens 0.665 spec 0.821 ppv 0.058 prev 0.016
+cpsc_s1 isp AF npos 206 true sens 0.854 spec 0.906 ppv 0.425 prev 0.075
+cpsc_s1 isp 1dAVb npos 119 true sens 0.555 spec 0.917 ppv 0.232 prev 0.044
+cpsc_s1 isp RBBB npos 86 true sens 0.837 spec 0.890 ppv 0.198 prev 0.031
+cpsc_s1 isp LBBB npos 54 true sens 0.870 spec 0.984 ppv 0.522 prev 0.020
+cpsc_s1 codetest 1dAVb npos 28 true sens 0.536 spec 0.949 ppv 0.268 prev 0.034
+cpsc_s1 codetest RBBB npos 34 true sens 0.735 spec 0.741 ppv 0.109 prev 0.041
+cpsc_s1 codetest LBBB npos 30 true sens 0.467 spec 0.942 ppv 0.233 prev 0.036
+cpsc_s1 code15 AF npos 290 true sens 0.521 spec 0.734 ppv 0.037 prev 0.019
+cpsc_s1 code15 1dAVb npos 257 true sens 0.241 spec 0.963 ppv 0.102 prev 0.017
+cpsc_s1 code15 RBBB npos 413 true sens 0.671 spec 0.787 ppv 0.082 prev 0.028
+cpsc_s1 code15 LBBB npos 245 true sens 0.555 spec 0.872 ppv 0.067 prev 0.016
+cpsc_s2 isp AF npos 206 true sens 0.641 spec 0.992 ppv 0.868 prev 0.075
+cpsc_s2 isp 1dAVb npos 119 true sens 0.605 spec 0.950 ppv 0.356 prev 0.044
+cpsc_s2 isp RBBB npos 86 true sens 0.965 spec 0.818 ppv 0.147 prev 0.031
+cpsc_s2 isp LBBB npos 54 true sens 0.630 spec 0.997 ppv 0.829 prev 0.020
+cpsc_s2 codetest 1dAVb npos 28 true sens 0.536 spec 0.980 ppv 0.484 prev 0.034
+cpsc_s2 codetest RBBB npos 34 true sens 0.794 spec 0.678 ppv 0.096 prev 0.041
+cpsc_s2 codetest LBBB npos 30 true sens 0.100 spec 0.981 ppv 0.167 prev 0.036
+cpsc_s2 code15 AF npos 290 true sens 0.159 spec 0.933 ppv 0.044 prev 0.019
+cpsc_s2 code15 1dAVb npos 257 true sens 0.078 spec 0.976 ppv 0.053 prev 0.017
+cpsc_s2 code15 RBBB npos 413 true sens 0.797 spec 0.762 ppv 0.087 prev 0.028
+cpsc_s2 code15 LBBB npos 245 true sens 0.086 spec 0.984 ppv 0.084 prev 0.016
+metric                auroc     npv     ppv    prev    sens    spec
+method                                                             
+BBSE                 0.1436  0.0117  0.5484  0.0785  0.3219  0.0750
+CBPE                 0.1059  0.0338  0.4774  0.0886  0.1457  0.0564
+CM-ATC                  NaN  0.0398  0.3934  0.0822  0.1420  0.0440
+CM-DoC                  NaN  0.0321  0.4962  0.0887  0.1495  0.0582
+Instr-prev           0.1436  0.0120  0.3924  0.0385  0.3219  0.0750
+Joint-prev           0.1436  0.0114  0.4071  0.0248  0.3219  0.0750
+LPM                  0.1198  0.0218  0.0781  0.0252  0.1860  0.0055
+LPM(emp-err)*        0.0802  0.0135  0.0935  0.0192  0.1663  0.0066
+LPM(src-def)         0.1198  0.0218  0.0781  0.0252  0.1860  0.0055
+LS-EM                0.1436  0.0157  0.5291  0.0958  0.3219  0.0750
+Mix-z                0.1435  0.1615  0.5453  0.1950  0.3224  0.0623
+PA-EM(ci)            0.0851  0.0220  0.1725  0.0344  0.1521  0.0141
+PA-EM(copula)        0.2457  0.0237  0.0875  0.0281  0.1977  0.0064
+PA-EM-joint(ci)      0.0627  0.0229  0.1822  0.0379  0.1233  0.0148
+PA-EM-joint(copula)  0.2164  0.0256  0.0898  0.0314  0.1900  0.0068
+Rule-ref             0.1191  0.0411  0.0569  0.0399  0.1706  0.0026
+Rule-ref(calib)      0.1220  0.0347  0.0607  0.0336  0.1824  0.0026
+Source               0.1436  0.0092  0.6380  0.1070  0.3219  0.0750

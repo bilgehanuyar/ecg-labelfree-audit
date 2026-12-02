@@ -1,0 +1,3 @@
+Target,Median range of true PPV across raters,Sensitivity,Specificity,Problems
+CODE-test,0.115,0.104,0.005,48
+ISP,0.151,0.175,0.009,30

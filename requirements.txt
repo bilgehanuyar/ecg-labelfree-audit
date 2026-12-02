@@ -1,0 +1,10 @@
+h5py==3.16.0
+matplotlib==3.11.2
+neurokit2==0.2.13
+numpy==2.5.3
+pandas==2.3.3
+pyarrow==26.0.0
+scikit-learn==1.9.1
+scipy==1.18.1
+torch==2.14.1
+wfdb==4.3.1

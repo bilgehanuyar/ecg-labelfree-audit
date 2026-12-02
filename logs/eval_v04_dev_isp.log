@@ -1,0 +1,47 @@
+isp_s0 cpsc AF npos 1221 true sens 0.742 spec 0.964 ppv 0.815 prev 0.178
+isp_s0 cpsc 1dAVb npos 722 true sens 0.634 spec 0.958 ppv 0.638 prev 0.105
+isp_s0 cpsc RBBB npos 1857 true sens 0.617 spec 0.989 ppv 0.954 prev 0.270
+isp_s0 cpsc LBBB npos 236 true sens 0.720 spec 0.997 ppv 0.899 prev 0.034
+isp_s0 codetest 1dAVb npos 28 true sens 0.607 spec 0.949 ppv 0.293 prev 0.034
+isp_s0 codetest RBBB npos 34 true sens 0.706 spec 0.991 ppv 0.774 prev 0.041
+isp_s0 codetest LBBB npos 30 true sens 0.767 spec 0.999 ppv 0.958 prev 0.036
+isp_s0 codetest SB npos 16 true sens 1.000 spec 0.899 ppv 0.163 prev 0.019
+isp_s0 codetest ST npos 37 true sens 0.892 spec 0.981 ppv 0.688 prev 0.045
+isp_s1 cpsc AF npos 1221 true sens 0.779 spec 0.939 ppv 0.733 prev 0.178
+isp_s1 cpsc 1dAVb npos 722 true sens 0.528 spec 0.991 ppv 0.876 prev 0.105
+isp_s1 cpsc RBBB npos 1857 true sens 0.638 spec 0.991 ppv 0.962 prev 0.270
+isp_s1 cpsc LBBB npos 236 true sens 0.720 spec 0.997 ppv 0.909 prev 0.034
+isp_s1 codetest 1dAVb npos 28 true sens 0.500 spec 0.981 ppv 0.483 prev 0.034
+isp_s1 codetest RBBB npos 34 true sens 0.765 spec 0.982 ppv 0.650 prev 0.041
+isp_s1 codetest LBBB npos 30 true sens 0.867 spec 0.989 ppv 0.743 prev 0.036
+isp_s1 codetest SB npos 16 true sens 0.938 spec 0.928 ppv 0.205 prev 0.019
+isp_s1 codetest ST npos 37 true sens 0.784 spec 0.987 ppv 0.744 prev 0.045
+isp_s2 cpsc AF npos 1221 true sens 0.788 spec 0.964 ppv 0.824 prev 0.178
+isp_s2 cpsc 1dAVb npos 722 true sens 0.738 spec 0.981 ppv 0.824 prev 0.105
+isp_s2 cpsc RBBB npos 1857 true sens 0.631 spec 0.991 ppv 0.963 prev 0.270
+isp_s2 cpsc LBBB npos 236 true sens 0.775 spec 0.996 ppv 0.884 prev 0.034
+isp_s2 codetest 1dAVb npos 28 true sens 0.714 spec 0.925 ppv 0.250 prev 0.034
+isp_s2 codetest RBBB npos 34 true sens 0.824 spec 0.979 ppv 0.622 prev 0.041
+isp_s2 codetest LBBB npos 30 true sens 0.900 spec 0.986 ppv 0.711 prev 0.036
+isp_s2 codetest SB npos 16 true sens 0.875 spec 0.915 ppv 0.169 prev 0.019
+isp_s2 codetest ST npos 37 true sens 0.595 spec 0.989 ppv 0.710 prev 0.045
+metric                auroc     npv     ppv    prev    sens    spec
+method                                                             
+BBSE                 0.0373  0.0209  0.2062  0.0279  0.1493  0.0186
+CBPE                 0.0280  0.0218  0.1595  0.0322  0.1236  0.0143
+CM-ATC                  NaN  0.0219  0.1774  0.0312  0.1181  0.0144
+CM-DoC                  NaN  0.0227  0.1614  0.0307  0.1388  0.0134
+Instr-prev           0.0373  0.0246  0.2010  0.0363  0.1493  0.0186
+Joint-prev           0.0373  0.0223  0.1845  0.0557  0.1493  0.0186
+LPM                  0.0505  0.0470  0.1056  0.0462  0.1706  0.0058
+LPM(emp-err)*        0.0628  0.0595  0.1085  0.0575  0.2246  0.0066
+LPM(src-def)         0.0540  0.0521  0.1944  0.0601  0.1933  0.0151
+LS-EM                0.0373  0.0199  0.2097  0.0342  0.1493  0.0186
+Mix-z                0.0696  0.1375  0.3193  0.1497  0.3647  0.0283
+PA-EM(ci)            0.0432  0.0444  0.1796  0.0540  0.1841  0.0164
+PA-EM(copula)        0.0824  0.0393  0.1587  0.0435  0.1973  0.0135
+PA-EM-joint(ci)      0.0387  0.0389  0.1758  0.0489  0.1777  0.0161
+PA-EM-joint(copula)  0.0902  0.0301  0.1930  0.0323  0.1925  0.0163
+Rule-ref             0.0820  0.0603  0.1772  0.0687  0.1903  0.0171
+Rule-ref(calib)      0.0927  0.0528  0.1038  0.0532  0.2132  0.0092
+Source               0.0373  0.0254  0.1912  0.0598  0.1493  0.0186

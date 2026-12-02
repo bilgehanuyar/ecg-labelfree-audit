@@ -1,0 +1,13 @@
+Stage,Metric,Median true value,Range
+Development,PPV,0.188,0.037–0.868
+Development,Specificity,0.933,0.678–0.997
+Development,Sensitivity,0.569,0.078–0.965
+Development,Prevalence,0.031,0.016–0.075
+Confirmatory,PPV,0.871,0.673–0.984
+Confirmatory,Specificity,0.996,0.933–1.000
+Confirmatory,Sensitivity,0.742,0.105–0.981
+Confirmatory,Prevalence,0.041,0.019–0.270
+Held-out site,PPV,0.589,0.123–0.931
+Held-out site,Specificity,0.984,0.807–0.999
+Held-out site,Sensitivity,0.675,0.133–0.947
+Held-out site,Prevalence,0.047,0.012–0.083

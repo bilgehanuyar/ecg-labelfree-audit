@@ -1,0 +1,49 @@
+             scope metric         method  n  clusters    MAE     lo     hi  P_PA_better
+  all 6 conditions    ppv             PA 45         6 0.1207 0.0812 0.1581          NaN
+  all 6 conditions    ppv Rule composite 45         6 0.1291 0.0923 0.1658       0.6420
+  all 6 conditions    ppv           CBPE 45         6 0.2471 0.1495 0.3332       0.9950
+  all 6 conditions    ppv         CM-ATC 45         6 0.2680 0.1703 0.3684       0.9970
+  all 6 conditions   spec             PA 45         6 0.0065 0.0026 0.0142          NaN
+  all 6 conditions   spec Rule composite 45         6 0.0065 0.0033 0.0106       0.6100
+  all 6 conditions   spec           CBPE 45         6 0.0093 0.0061 0.0125       0.7525
+  all 6 conditions   spec         CM-ATC 45         6 0.0104 0.0069 0.0137       0.8360
+  all 6 conditions   sens             PA 45         6 0.1417 0.0928 0.1894          NaN
+  all 6 conditions   sens Rule composite 45         6 0.1980 0.1369 0.2480       0.9990
+  all 6 conditions   sens           CBPE 45         6 0.1290 0.0620 0.2115       0.3650
+  all 6 conditions   sens         CM-ATC 45         6 0.1458 0.0810 0.2283       0.5180
+  all 6 conditions   prev             PA 45         6 0.0393 0.0176 0.0642          NaN
+  all 6 conditions   prev Rule composite 45         6 0.0479 0.0180 0.0796       0.9750
+  all 6 conditions   prev           CBPE 45         6 0.0289 0.0139 0.0443       0.1840
+  all 6 conditions   prev         CM-ATC 45         6 0.0304 0.0157 0.0443       0.2110
+scalar-defined (5)    ppv             PA 39         5 0.1157 0.0734 0.1592          NaN
+scalar-defined (5)    ppv Rule composite 39         5 0.1399 0.1109 0.1740       1.0000
+scalar-defined (5)    ppv           CBPE 39         5 0.2789 0.2048 0.3674       1.0000
+scalar-defined (5)    ppv         CM-ATC 39         5 0.2998 0.2266 0.3948       1.0000
+scalar-defined (5)   spec             PA 39         5 0.0032 0.0024 0.0042          NaN
+scalar-defined (5)   spec Rule composite 39         5 0.0061 0.0027 0.0108       1.0000
+scalar-defined (5)   spec           CBPE 39         5 0.0099 0.0063 0.0131       1.0000
+scalar-defined (5)   spec         CM-ATC 39         5 0.0104 0.0063 0.0140       1.0000
+scalar-defined (5)   sens             PA 39         5 0.1484 0.0944 0.2024          NaN
+scalar-defined (5)   sens Rule composite 39         5 0.1866 0.1128 0.2399       0.9870
+scalar-defined (5)   sens           CBPE 39         5 0.1441 0.0744 0.2387       0.4135
+scalar-defined (5)   sens         CM-ATC 39         5 0.1636 0.0996 0.2486       0.5850
+scalar-defined (5)   prev             PA 39         5 0.0386 0.0146 0.0692          NaN
+scalar-defined (5)   prev Rule composite 39         5 0.0453 0.0144 0.0860       0.9230
+scalar-defined (5)   prev           CBPE 39         5 0.0319 0.0151 0.0463       0.3360
+scalar-defined (5)   prev         CM-ATC 39         5 0.0327 0.0161 0.0469       0.3360
+           AF only    ppv             PA  6         1 0.1531 0.1531 0.1531          NaN
+           AF only    ppv Rule composite  6         1 0.0591 0.0591 0.0591       0.0000
+           AF only    ppv           CBPE  6         1 0.0401 0.0401 0.0401       0.0000
+           AF only    ppv         CM-ATC  6         1 0.0609 0.0609 0.0609       0.0000
+           AF only   spec             PA  6         1 0.0277 0.0277 0.0277          NaN
+           AF only   spec Rule composite  6         1 0.0094 0.0094 0.0094       0.0000
+           AF only   spec           CBPE  6         1 0.0055 0.0055 0.0055       0.0000
+           AF only   spec         CM-ATC  6         1 0.0102 0.0102 0.0102       0.0000
+           AF only   sens             PA  6         1 0.0983 0.0983 0.0983          NaN
+           AF only   sens Rule composite  6         1 0.2722 0.2722 0.2722       1.0000
+           AF only   sens           CBPE  6         1 0.0304 0.0304 0.0304       0.0000
+           AF only   sens         CM-ATC  6         1 0.0305 0.0305 0.0305       0.0000
+           AF only   prev             PA  6         1 0.0438 0.0438 0.0438          NaN
+           AF only   prev Rule composite  6         1 0.0645 0.0645 0.0645       1.0000
+           AF only   prev           CBPE  6         1 0.0097 0.0097 0.0097       0.0000
+           AF only   prev         CM-ATC  6         1 0.0154 0.0154 0.0154       0.0000

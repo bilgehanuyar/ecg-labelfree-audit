@@ -1,0 +1,21 @@
+Metric,Contrast (error difference),Mean difference [crossed bootstrap 95% CI],Pairs favouring first,Leave-one-institution-out range
+PPV,Latent model - CBPE,"-0.222 [-0.447, -0.047]",9/9,-0.270 to -0.094
+PPV,Latent model - CM-ATC,"-0.206 [-0.349, -0.097]",9/9,-0.249 to -0.129
+PPV,Rule reference - CBPE,"-0.231 [-0.453, -0.072]",9/9,-0.280 to -0.101
+PPV,Rule reference - CM-ATC,"-0.215 [-0.361, -0.085]",9/9,-0.260 to -0.137
+PPV,Latent model - Rule reference,"+0.009 [-0.020, +0.028]",3/9,+0.002 to +0.026
+Specificity,Latent model - CBPE,"-0.023 [-0.057, -0.002]",9/9,-0.029 to -0.003
+Specificity,Latent model - CM-ATC,"-0.018 [-0.044, -0.003]",9/9,-0.023 to -0.004
+Specificity,Rule reference - CBPE,"-0.025 [-0.060, -0.002]",9/9,-0.031 to -0.005
+Specificity,Rule reference - CM-ATC,"-0.020 [-0.046, -0.004]",9/9,-0.025 to -0.006
+Specificity,Latent model - Rule reference,"+0.002 [-0.001, +0.005]",1/9,+0.001 to +0.005
+Sensitivity,Latent model - CBPE,"+0.033 [-0.011, +0.080]",4/9,+0.016 to +0.050
+Sensitivity,Latent model - CM-ATC,"+0.030 [-0.026, +0.088]",4/9,+0.009 to +0.051
+Sensitivity,Rule reference - CBPE,"+0.095 [+0.034, +0.187]",1/9,+0.057 to +0.165
+Sensitivity,Rule reference - CM-ATC,"+0.092 [+0.028, +0.181]",2/9,+0.051 to +0.157
+Sensitivity,Latent model - Rule reference,"-0.062 [-0.132, +0.001]",7/9,-0.116 to -0.035
+Prevalence,Latent model - CBPE,"-0.017 [-0.072, +0.020]",5/9,-0.028 to +0.010
+Prevalence,Latent model - CM-ATC,"-0.015 [-0.065, +0.018]",5/9,-0.025 to +0.009
+Prevalence,Rule reference - CBPE,"-0.003 [-0.058, +0.031]",3/9,-0.016 to +0.022
+Prevalence,Rule reference - CM-ATC,"-0.001 [-0.051, +0.033]",3/9,-0.013 to +0.021
+Prevalence,Latent model - Rule reference,"-0.014 [-0.021, -0.008]",9/9,-0.020 to -0.012

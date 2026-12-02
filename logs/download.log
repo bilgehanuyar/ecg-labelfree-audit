@@ -1,0 +1,15 @@
++ z=https://zenodo.org/records
++ curl -sSL -C - -o codetest/data.zip 'https://zenodo.org/records/3765780/files/data.zip?download=1'
++ curl -sSL -C - -o ptbxl/ptbxl_processing.ipynb 'https://zenodo.org/records/7006692/files/ptbxl_processing.ipynb?download=1'
++ curl -sSL -C - -o ptbxl/ptbxl_test.hdf5 'https://zenodo.org/records/7006692/files/ptbxl_test.hdf5?download=1'
++ curl -sSL -C - -o cpsc/cpsc.zip 'https://zenodo.org/records/6362422/files/PhysioNetChallenge2020_Training_CPSC.zip?download=1'
++ curl -sSL -C - -o code15/exams.csv 'https://zenodo.org/records/4916206/files/exams.csv?download=1'
++ curl -sSL -C - -o ptbxl/ptbxl_train.hdf5 'https://zenodo.org/records/7006692/files/ptbxl_train.hdf5?download=1'
++ for i in 0 1 2
++ curl -sSL -C - -o code15/exams_part0.zip 'https://zenodo.org/records/4916206/files/exams_part0.zip?download=1'
++ for i in 0 1 2
++ curl -sSL -C - -o code15/exams_part1.zip 'https://zenodo.org/records/4916206/files/exams_part1.zip?download=1'
++ for i in 0 1 2
++ curl -sSL -C - -o code15/exams_part2.zip 'https://zenodo.org/records/4916206/files/exams_part2.zip?download=1'
++ echo DONE
+DONE

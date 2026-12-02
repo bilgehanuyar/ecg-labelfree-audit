@@ -1,0 +1,25 @@
+code15_s0 isp ST npos 101 true sens 0.762 spec 0.995 ppv 0.846 prev 0.037
+code15_s0 codetest ST npos 37 true sens 0.865 spec 0.999 ppv 0.970 prev 0.045
+code15_s1 isp ST npos 101 true sens 0.752 spec 0.995 ppv 0.854 prev 0.037
+code15_s1 codetest ST npos 37 true sens 0.865 spec 0.997 ppv 0.941 prev 0.045
+code15_s2 isp ST npos 101 true sens 0.733 spec 0.995 ppv 0.860 prev 0.037
+code15_s2 codetest ST npos 37 true sens 0.892 spec 0.996 ppv 0.917 prev 0.045
+metric                auroc     npv     ppv    prev    sens    spec
+method                                                             
+BBSE                 0.0060  0.0035  0.1740  0.0094  0.0665  0.0066
+CBPE                 0.0070  0.0031  0.2149  0.0112  0.0355  0.0085
+CM-ATC                  NaN  0.0042  0.2376  0.0131  0.0657  0.0093
+CM-DoC                  NaN  0.0031  0.2137  0.0112  0.0370  0.0085
+Instr-prev           0.0060  0.0025  0.1492  0.0080  0.0665  0.0066
+Joint-prev           0.0060  0.0036  0.1744  0.0081  0.0665  0.0066
+LPM                  0.0057  0.0187  0.0841  0.0210  0.1980  0.0031
+LPM(src-def)         0.0064  0.0224  0.0966  0.0250  0.2153  0.0035
+LS-EM                0.0060  0.0030  0.1544  0.0069  0.0665  0.0066
+Mix-z                0.0413  0.0982  0.1020  0.0982  0.5062  0.0037
+PA-EM(ci)            0.0072  0.0277  0.1009  0.0303  0.2808  0.0037
+PA-EM(copula)        0.0062  0.0331  0.1006  0.0354  0.3139  0.0037
+PA-EM-joint(ci)      0.0076  0.0276  0.1006  0.0302  0.2831  0.0037
+PA-EM-joint(copula)  0.0077  0.0332  0.1003  0.0356  0.3191  0.0037
+Rule-ref             0.0053  0.0009  0.0453  0.0007  0.0249  0.0016
+Rule-ref(calib)      0.0096  0.0212  0.0870  0.0236  0.2280  0.0032
+Source               0.0060  0.0043  0.2352  0.0177  0.0665  0.0066
