@@ -135,8 +135,8 @@ re-implementations, not the authors' official code; one compact CNN family.
 
 ## Use of AI assistants
 
-Code and documentation were developed with the assistance of AI tools (Anthropic Claude, OpenAI ChatGPT).
-The author reviewed the outputs and is responsible for the content.
+Code and documentation were developed with the assistance of Anthropic Claude (programming, literature checks and
+language editing). The author reviewed the outputs and takes full responsibility for the content.
 
 ## Licence
 
